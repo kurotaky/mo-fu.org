@@ -5,11 +5,11 @@
     <h1 class="title is-1">Yuta Kurotaki</h1>
     <dragon/>
       <h2 class="title is-2">About</h2>
-      <p>As CTO of the SUZURI and minne Business Division at GMO Pepabo, Inc., I oversee the technical management of "SUZURI," a platform that enables easy creation and sale of original goods and items, and "minne," a marketplace for handmade works. To create engaging experiences that spark curiosity, I drive the development and expansion of new service values utilizing AI technology, such as SUZURI's remote MCP server for AI agents. I also serve as a Developer Expert (Next-Generation IoT Systems) at GMO Internet Group, Inc. and as a steering committee member (幹事) of the Japan CTO Association. As a Ph.D. candidate at Yokohama National University and a member of Pepabo Research and Development Institute, I research stretchable wearable devices combined with machine learning, and reservoir computing for edge devices.</p>
+      <p>As CTO of the SUZURI and minne Business Division at GMO Pepabo, Inc., I oversee the technical management of "SUZURI," a platform that enables easy creation and sale of original goods and items, and "minne," a marketplace for handmade works. To create engaging experiences that spark curiosity, I drive the development and expansion of new service values utilizing AI technology, such as SUZURI's remote MCP server for AI agents. I also serve as a Developer Expert (Next-Generation IoT Systems) at GMO Internet Group, Inc. and as a steering committee member (幹事) of the Japan CTO Association. I received my Doctor of Engineering degree from Yokohama National University in December 2026. As a member of Pepabo Research and Development Institute, I research stretchable wearable devices combined with machine learning, and reservoir computing for edge devices.</p>
       <h2 class="title is-2">Profile</h2>
         <ul>
           <li>
-          April 2020 - Present, Ph.D. Candidate (Engineering), <a href="https://www.ynu.ac.jp/" target="_blank">Yokohama National University</a>
+          April 2020 - December 2026, Doctor of Engineering, <a href="https://www.ynu.ac.jp/" target="_blank">Yokohama National University</a>
           </li>
           <li>
           January 2026 - Present, CTO of SUZURI and minne Business Division, <a href="https://pepabo.com/" target="_blank">GMO Pepabo, Inc.</a>
